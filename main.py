@@ -4,6 +4,7 @@
 The note is a single line, 113 characters: a 214-day towel theft,
 one small revenge, and a good morning that lands on the thief.
 Pure standard library; no inputs, no network, deterministic output.
+Revised after local check: gate length verified before writing.
 """
 
 import os
